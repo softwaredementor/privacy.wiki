@@ -34,10 +34,12 @@ You have the right to:
 
 Access, update, or delete your data, where applicable.
 Opt out of data collection by uninstalling the app.
+
 6. Third-Party Services
 TimerPro uses third-party services such as Firebase Analytics and Crashlytics. These services collect and process information under their own privacy policies. Please review their policies for more information:
 
 Firebase Privacy Policy
+
 7. Changes to This Privacy Policy
 We may update this Privacy Policy periodically. Any changes will be posted on this page with the updated effective date. Continued use of the app constitutes acceptance of the updated Privacy Policy.
 
