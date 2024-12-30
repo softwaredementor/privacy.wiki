@@ -14,6 +14,7 @@ Information about app installations, updates, and removals.
 e. Telemetry and Analytics
 Anonymous user behavior data for analytics and performance tracking.
 No personally identifiable information (PII) is collected through telemetry.
+
 2. How We Use Your Information
 We use the information we collect to:
 
@@ -21,6 +22,7 @@ Improve app performance and functionality.
 Monitor and analyze trends to enhance user experience.
 Identify and fix issues such as crashes and errors.
 Generate aggregated analytics reports for internal decision-making.
+
 3. Sharing Your Information
 We do not sell or share your information with third parties for marketing purposes. However, we may share your information with:
 
